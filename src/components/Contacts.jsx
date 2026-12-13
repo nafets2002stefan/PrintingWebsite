@@ -57,7 +57,7 @@ function Contacts() {
                     <div className='relative h-96 md:h-[500px]'>
                         <iframe
                             className='w-full h-full'
-                            src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d2719.8!2d28.845950366042775!3d47.06123873202801!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zNDfCsDAzJzQwLjUiTiAyOMKwNTAnNDUuNCJF!5e0!3m2!1sro!2s!4v1735000000000!5m2!1sro!2s"
+                            src="https://maps.google.com/maps?q=Strada%20Mitropolit%20B%C4%83nulescu-Bodoni%2057%2F1%2C%20Chi%C8%99in%C4%83u%2C%20Moldova&z=17&hl=ro&output=embed"
                             allowFullScreen=""
                             loading="lazy"
                             referrerPolicy="no-referrer-when-downgrade"

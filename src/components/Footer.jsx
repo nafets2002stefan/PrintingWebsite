@@ -24,7 +24,7 @@ const Footer = () => {
     const contactInfo = [
         { icon: <FaPhone />, text: '+373 79 73 16 88', href: 'tel:+37379731688' },
         { icon: <FaEnvelope />, text: 'flexprintgroup@gmail.com', href: 'mailto:flexprintgroup@gmail.com' },
-        { icon: <FaMapMarkerAlt />, text: 'Strada Socoleni 7/2, Chișinău', href: '#' },
+        { icon: <FaMapMarkerAlt />, text: 'Strada Mitropolit Bănulescu-Bodoni 57/1, Chișinău', href: '#' },
     ]
 
     const socialMedia = [
